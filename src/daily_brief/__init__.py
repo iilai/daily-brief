@@ -15,7 +15,7 @@ from daily_brief.write import PROJECT_DIR, write_brief
 LOG_DIR = PROJECT_DIR / "logs"
 
 
-def build_model(name: str = "qwen4-35b-a3b") -> OpenAIChatModel:
+def build_model(name: str = "gemma-4-12b") -> OpenAIChatModel:
     provider = OpenAICompatibleProvider(
         "llama-swap",
         base_url="http://127.0.0.1:8080/v1",
