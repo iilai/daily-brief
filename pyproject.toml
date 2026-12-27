@@ -1,7 +1,7 @@
 [project]
 name = "daily-brief"
 version = "0.1.0"
-description = "Add your description here"
+description = "A daily tech news brief, picked and summarised by a local language model"
 readme = "README.md"
 authors = [
     { name = "Eeli Austin" }

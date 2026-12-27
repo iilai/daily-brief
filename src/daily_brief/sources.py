@@ -34,7 +34,7 @@ def fetch_recent(hours: int = 24) -> list[Item]:
     for source, url in FEEDS.items():
         feed = feedparser.parse(url)
         if feed.get("bozo") and not feed.entries:
-            logging.warning("%s: FAILED (%s)", source, feed.get("bozo_exception"))  # <- changed
+            logging.warning("%s: FAILED (%s)", source, feed.get("bozo_exception"))
             continue
 
         count = 0
@@ -58,6 +58,6 @@ def fetch_recent(hours: int = 24) -> list[Item]:
             if count >= MAX_PER_FEED:
                 break
 
-        logging.info("%s: %d new", source, count)  # <- changed
+        logging.info("%s: %d new", source, count)
 
     return items
